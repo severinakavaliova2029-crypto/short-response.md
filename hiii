@@ -1,0 +1,4 @@
+1. so dont make change in your main 
+2.so u can create touch(file) inside branch. you can answer short response, questions etc.
+3.git command line tool that allow u to track and manage changes to your code. github web based platform to store repos in your cloud and collaborate with other developers. 
+4. git add . need to go first and after that: git commit -m "saving work"

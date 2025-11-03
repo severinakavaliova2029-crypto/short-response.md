@@ -1,0 +1,38 @@
+Welcome to **treeLife**, your guide to learning about the beauty, diversity, and importance of trees around the world.
+
+--------------
+### About us
+at **TreeLife**, we`re passionate about forests and green living.
+our mission is to:
+- educate people about the different types of trees.
+- Promote substainable firstry.
+> "the best time to plant a tree was 20 years ago. the second best time is now."
+*- chinese proverb*
+---
+### Features trees
+**Oak Tree**
+**scienfic Name:** *quercus robur*
+known for its strength and longevity, the oak is a symbol of endurance.
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBBhx6-1bHI9nfO7iTlMkki_JffI3-Cl4kXs2Cetic9U54jwLGBD1QrrzNiLRBUAzFo1NPiGnMF3VVsr5SQeThDN-Ty6l6q-FMVbufOQ&amp;s=10" alt="How Tree Growth Affects Tree Failure - Alabama Cooperative Extension System"/>
+
+---
+### Pine Tree 
+**scientific Name:** *Pinus*
+Evergreen and aromatic, pine trees trrive in colder regions.
+<img src="https://www.eekwi.org/sites/default/files/2019-12/healthygreentrees.jpg" alt="Forever Green | EEK WI"/>
+
+---
+### Tree Identification Tool
+you can use this simple **javascript** function to identify a tree by its characteristics:
+```
+function identify-tree(leaf_shape, region){
+if (leaf-shape == "needle" && region == "cold"){
+    return "pine Tree"
+ } else if(leaf_shape == "broad" && region == "temperate"){
+    return "Dak Tree"
+    }else{
+        return "Unknown Tree"
+    }
+}
+console, log(idetify_tree("needle", "cold")
+```
